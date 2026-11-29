@@ -1,0 +1,7 @@
+# hy8-bridge: install in a dedicated Python venv on Windows
+# Tested with Python 3.13, HY-8 7.60
+mcp==1.9.4
+pydantic==2.13.4
+pywinauto==0.6.9
+pywin32==312
+comtypes==1.4.16
